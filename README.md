@@ -12,7 +12,7 @@ npx inversebrah
 
 That's it. Enjoy the wassie ASCII art in your terminal.
 
-<img src="./screenshot.png" width="400" alt="screenshot" />
+<img src="https://raw.githubusercontent.com/apoorvlathey/inversebrah/main/screenshot.png" width="400" alt="screenshot" />
 
 ## License
 

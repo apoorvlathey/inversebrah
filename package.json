@@ -17,8 +17,14 @@
   ],
   "author": "https://x.com/apoorveth",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apoorvlathey/inversebrah.git"
+  },
   "files": [
     "bin",
-    "ascii.md"
+    "ascii.md",
+    "README.md",
+    "screenshot.png"
   ]
 }
