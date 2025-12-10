@@ -1,6 +1,6 @@
 {
   "name": "inversebrah",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "lil shid in your terminal",
   "main": "index.js",
   "bin": {
