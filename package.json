@@ -1,0 +1,24 @@
+{
+  "name": "inversebrah",
+  "version": "1.0.0",
+  "description": "lil shid in your terminal",
+  "main": "index.js",
+  "bin": {
+    "inversebrah": "./bin/inversebrah.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "inversebrah",
+    "lil shid",
+    "ascii art",
+    "wassie"
+  ],
+  "author": "https://x.com/apoorveth",
+  "license": "MIT",
+  "files": [
+    "bin",
+    "ascii.md"
+  ]
+}
